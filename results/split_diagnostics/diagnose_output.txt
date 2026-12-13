@@ -1,0 +1,45 @@
+# Output of:  python university_v5_engine.py --csv Combined.csv --out v5_diag --phase diagnose
+# Engine: src/university_v5_engine.py (diagnose phase is identical in session 1 and the final engine).
+# Run on Kaggle, 10 December 2026. Hashes are computed over all candidate features after the
+# feature-provenance exclusions (Attack Tool, Label, index, Seq, Offset, SrcTCPBase, DstTCPBase).
+
+== group_shuffle: rows [542789, 189261, 483840] ([44.64, 15.57, 39.79]%), max class-prior gap 11.92 pp
+                 train    val    test
+Benign          169733  60214  247790
+HTTPFlood        98336  21299   21177
+ICMPFlood          837    181     137
+SYNFlood          6999   1288    1434
+SYNScan          15481   3311    1251
+SlowrateDoS      51222  10954   10948
+TCPConnectScan   18886   1019     147
+UDPFlood        172282  88259  196799
+UDPScan           9013   2736    4157
+
+== stratified_group: rows [1132853, 70648, 12389] ([93.17, 5.81, 1.02]%), max class-prior gap 13.56 pp
+                 train    val  test
+Benign          437058  36943  3736
+HTTPFlood       129041   9405  2366
+ICMPFlood         1048     69    38
+SYNFlood          8863    728   130
+SYNScan          18223   1023   797
+SlowrateDoS      67175   4731  1218
+TCPConnectScan   20027     20     5
+UDPFlood        436257  16992  4091
+UDPScan          15161    737     8
+
+== dedup: rows [218327, 46784, 46785] ([70.0, 15.0, 15.0]%), max class-prior gap 0.0 pp
+                train    val   test
+Benign          35363   7578   7578
+HTTPFlood       95300  20421  20422
+ICMPFlood         433     93     93
+SYNFlood         5858   1255   1255
+SYNScan           207     45     44
+SlowrateDoS     51053  10940  10940
+TCPConnectScan    153     33     33
+UDPFlood        29730   6370   6371
+UDPScan           230     49     49
+
+== Label conflicts: {'rows': 1215890, 'unique_hashes': 345621, 'duplicate_rows': 870269, 'conflicting_hashes': 33725, 'rows_in_conflicting_hashes': 632435}
+   conflict rows by class: {'Benign': 281545, 'HTTPFlood': 16, 'ICMPFlood': 0, 'SYNFlood': 0, 'SYNScan': 4, 'SlowrateDoS': 12, 'TCPConnectScan': 3, 'UDPFlood': 350853, 'UDPScan': 2}
+   top pairs: [('Benign/UDPFlood', 632382), ('HTTPFlood/SlowrateDoS', 24), ('Benign/HTTPFlood', 20), ('SYNScan/TCPConnectScan', 4), ('SYNScan/UDPScan', 3), ('TCPConnectScan/UDPScan', 2)]
+   largest hash groups: [271476, 103527, 81022, 22720, 16956, 4054, 2996, 2726, 987, 975]

@@ -1,0 +1,48 @@
+{
+  "title": "Leakage-audited federated learning for intrusion detection in 6G-enabled networks: code and results",
+  "upload_type": "software",
+  "description": "Code, run manifests and run-level results for the article 'Leakage-audited federated learning for intrusion detection in 6G-enabled networks: a non-IID evaluation on 5G-NIDD' (submitted to ICT Express). Includes the duplicate and label-conflict audit of 5G-NIDD, FedAvg/FedProx experiments under Dirichlet label skew (10 paired seeds), validation-only leakage diagnostics, frozen tuning files, per-run checkpoints and figure scripts. The 5G-NIDD dataset itself is not redistributed (https://doi.org/10.21227/xtep-hv36).",
+  "creators": [
+    {
+      "name": "Alkoffash, Mahmud S.",
+      "affiliation": "King Abdulaziz University; Al-Balqa Applied University"
+    },
+    {
+      "name": "Obeidat, Atef Ahmed",
+      "affiliation": "Al-Balqa Applied University",
+      "orcid": "0000-0003-3927-2487"
+    },
+    {
+      "name": "Hanandeh, Essam Said",
+      "affiliation": "Jerash University"
+    },
+    {
+      "name": "Al-Qablan, Tamara Amjad",
+      "affiliation": "Al-Balqa Applied University"
+    },
+    {
+      "name": "Thuneibat, Saed",
+      "affiliation": "Al-Balqa Applied University"
+    }
+  ],
+  "keywords": [
+    "federated learning",
+    "intrusion detection",
+    "data leakage",
+    "label noise",
+    "FedProx",
+    "5G-NIDD",
+    "6G security"
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.21227/xtep-hv36",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Funded by the Deanship of Scientific Research (DSR), King Abdulaziz University, Jeddah, Saudi Arabia, grant IPP: 1145-137-2026."
+}

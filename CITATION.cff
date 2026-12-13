@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this software record."
+title: "Leakage-audited federated learning for intrusion detection in 6G-enabled networks: code and results"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+authors:
+  - family-names: Alkoffash
+    given-names: Mahmud S.
+    affiliation: King Abdulaziz University; Al-Balqa Applied University
+    email: malkoffash@kau.edu.sa
+  - family-names: Obeidat
+    given-names: Atef Ahmed
+    affiliation: Al-Balqa Applied University
+    orcid: "https://orcid.org/0000-0003-3927-2487"
+  - family-names: Hanandeh
+    given-names: Essam Said
+    affiliation: Jerash University
+  - family-names: Al-Qablan
+    given-names: Tamara Amjad
+    affiliation: Al-Balqa Applied University
+  - family-names: Thuneibat
+    given-names: Saed
+    affiliation: Al-Balqa Applied University
+keywords:
+  - federated learning
+  - intrusion detection
+  - data leakage
+  - label noise
+  - FedProx
+  - 5G-NIDD
+preferred-citation:
+  type: article
+  title: "Leakage-audited federated learning for intrusion detection in 6G-enabled networks: a non-IID evaluation on 5G-NIDD"
+  authors:
+    - family-names: Alkoffash
+      given-names: Mahmud S.
+    - family-names: Obeidat
+      given-names: Atef Ahmed
+    - family-names: Hanandeh
+      given-names: Essam Said
+    - family-names: Al-Qablan
+      given-names: Tamara Amjad
+    - family-names: Thuneibat
+      given-names: Saed
+  journal: "ICT Express"
+  year: 2026
+  notes: "Submitted"
