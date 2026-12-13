@@ -1,10 +1,14 @@
 # Leakage-audited federated learning for intrusion detection in 6G-enabled networks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166665.svg)](https://doi.org/10.5281/zenodo.25166665)
+
 Code, run manifests and run-level results for the article
 
 > M.S. Alkoffash, A.A. Obeidat, E.S. Hanandeh, T.A. Al-Qablan, S. Thuneibat,
 > *Leakage-audited federated learning for intrusion detection in 6G-enabled networks: a non-IID evaluation on 5G-NIDD*,
 > submitted to ICT Express (2026).
+>
+> Software archive: https://doi.org/10.5281/zenodo.25166665
 
 The repository lets anyone check every number in the paper against the run-level files, rebuild the figures,
 and rerun the full study on a single Kaggle T4 GPU.

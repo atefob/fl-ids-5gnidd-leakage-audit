@@ -4,6 +4,8 @@ title: "Leakage-audited federated learning for intrusion detection in 6G-enabled
 version: 1.0.0
 date-released: 2026-12-13
 license: MIT
+doi: 10.5281/zenodo.25166665
+repository-code: "https://github.com/atefob/fl-ids-5gnidd-leakage-audit"
 authors:
   - family-names: Alkoffash
     given-names: Mahmud S.
